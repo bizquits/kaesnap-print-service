@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Generic USB Thermal Printers (Vendor Class 7 = Printer) -->
+    <usb-device class="7" subclass="1" protocol="2" />
+    <usb-device class="7" subclass="1" protocol="1" />
+    <!-- Epson -->
+    <usb-device vendor-id="1208" />
+    <!-- Star Micronics -->
+    <usb-device vendor-id="1160" />
+    <!-- Bixolon -->
+    <usb-device vendor-id="11948" />
+    <!-- Citizen -->
+    <usb-device vendor-id="2665" />
+    <!-- Sewoo -->
+    <usb-device vendor-id="9568" />
+    <!-- Generic Chinese Thermal -->
+    <usb-device vendor-id="26728" />
+    <usb-device vendor-id="1659" />
+</resources>
